@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Dylan · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Dylan Reed by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Dylan">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for @dylanreeduk by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Dylan · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - Dylan Reed</h1>
+  </header>
+
+  
+<p><strong>Architecture deliverable</strong> · Full funnel diagram, phase mapping, tech stack, integration points.</p>
+<hr />
+<h2>Funnel Diagram (top to bottom)</h2>
+<pre><code>ENTRY POINTS
+├── @dylanreeduk IG (9.9K) ─────────────────────────┐
+├── YouTube channel (UC95...g_w) ──────────────────┤
+├── Facebook /amazonelites page ────────────────────┤
+├── fbasuperseller.com SEO traffic ────────────────┤
+└── Cold ads (Phase 4) - Meta + YouTube ───────────┘
+                              ↓
+                    LINKTREE / BIO ROUTER
+                              ↓
+              ┌──── FBA READINESS SCORECARD ────────┐
+              │     (Typeform · 8q · 4 min)          │
+              │     Captures email + segments        │
+              └────────────────────┬─────────────────┘
+                                   ↓
+                ┌──────────────────┼──────────────────┐
+                ↓                  ↓                  ↓
+        Score 71-100         Score 41-70         Score 0-40
+        (Cohort-ready)       (Course pool)       (Foundations)
+                ↓                  ↓                  ↓
+        INNER CIRCLE          ELITES ACADEMY     FREE TRAINING
+        WAITLIST              COURSE LANDING     (existing /new-system)
+        (capped 20/intake)    (existing path)
+                ↓                  ↓
+        APPLICATION           CHECKOUT
+        (Typeform)            (Stripe / Kajabi)
+                ↓                  ↓
+        ENROLMENT CALL        COURSE BUYER
+        (Calendly)            ONBOARDING
+                ↓                  ↓
+        COHORT KICKOFF        COURSE NURTURE
+        (12-week programme)   (Implementation accountability)
+                                   ↓
+                          QUALIFIED COHORT APPLICANT
+                          (3-6 months downstream)
+
+PARALLEL CONTINUITY TRACK
+COURSE BUYERS → FBA Operator Membership (£97-£197/mo)
+                (auto-included with course as 90-day trial)
+                → renews on cycle, locks in monthly LTV
+</code></pre>
+<h2>Phase Mapping</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Phase</th>
+<th>Owner</th>
+<th>Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FBA Inner Circle cohort landing page</td>
+<td>1</td>
+<td>AG1</td>
+<td>Webflow / custom HTML</td>
+</tr>
+<tr>
+<td>Cohort application Typeform</td>
+<td>1</td>
+<td>AG1</td>
+<td>Typeform</td>
+</tr>
+<tr>
+<td>Calendly cohort enrolment call link</td>
+<td>1</td>
+<td>AG1 + Dylan</td>
+<td>Calendly</td>
+</tr>
+<tr>
+<td>Stripe / Kajabi cohort checkout</td>
+<td>1</td>
+<td>AG1</td>
+<td>Stripe + Kajabi</td>
+</tr>
+<tr>
+<td>Pixel + GA4 + retargeting tags</td>
+<td>1</td>
+<td>AG1</td>
+<td>Meta Pixel + GA4 + GTM</td>
+</tr>
+<tr>
+<td>FBA Readiness Scorecard quiz</td>
+<td>2</td>
+<td>AG1</td>
+<td>Typeform (quiz logic)</td>
+</tr>
+<tr>
+<td>8-touch nurture sequence (segmented)</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit (or Kajabi)</td>
+</tr>
+<tr>
+<td>Bio link router</td>
+<td>2</td>
+<td>AG1</td>
+<td>Linktree (Pro) or Beacons</td>
+</tr>
+<tr>
+<td>14-day welcome flow</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit</td>
+</tr>
+<tr>
+<td>Operator Membership tier setup</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kajabi / Skool</td>
+</tr>
+<tr>
+<td>Photoshoot + B-roll</td>
+<td>3</td>
+<td>AG1 + photographer</td>
+<td>UK studio + 3PL site</td>
+</tr>
+<tr>
+<td>Hook bank + content calendar</td>
+<td>3</td>
+<td>AG1 + Dylan</td>
+<td>Notion + Frame.io</td>
+</tr>
+<tr>
+<td>YouTube pinned video + end-screen template</td>
+<td>3</td>
+<td>AG1 + Dylan</td>
+<td>YouTube Studio + Final Cut Pro</td>
+</tr>
+<tr>
+<td>Meta + YouTube ads</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta Ads Manager + Google Ads</td>
+</tr>
+<tr>
+<td>Retargeting campaigns</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta + Google + GTM</td>
+</tr>
+<tr>
+<td>Lookalike audiences</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta CAPI + audience builder</td>
+</tr>
+</tbody>
+</table>
+<h2>Tech Stack (recommended, swappable)</h2>
+<ul>
+<li><strong>CMS / Course host:</strong> Kajabi (Dylan's existing host - keep)</li>
+<li><strong>Landing pages:</strong> Webflow (control) or Kajabi-native (speed)</li>
+<li><strong>Email:</strong> Kit / ConvertKit (preferred for info-product audiences) or Kajabi-native</li>
+<li><strong>Quiz / Scorecard:</strong> Typeform (preferred - clean UX, integrates with Kit)</li>
+<li><strong>Payment:</strong> Stripe (cohort + course) + Whop (membership if Skool moves to Whop)</li>
+<li><strong>Video host:</strong> Wistia (cohort sales VSL) + YouTube (organic) + Loom (1:1 office hours recap)</li>
+<li><strong>Analytics:</strong> GA4 + Meta Pixel + Microsoft Clarity (heatmaps)</li>
+<li><strong>CRM:</strong> GHL (preferred for info-product) or Kajabi-native</li>
+<li><strong>Community / Membership:</strong> Skool (preferred - low overhead) or migrate existing Facebook /amazonelites to Skool</li>
+<li><strong>Scheduling:</strong> Calendly (default) for cohort enrolment calls + monthly office hours</li>
+<li><strong>Project / build:</strong> Notion (handover-friendly) + Linear (engineering)</li>
+</ul>
+<h2>Integration Points</h2>
+<ol>
+<li>Scorecard -&gt; Email · Typeform triggers Kit on quiz completion with score tag</li>
+<li>Email -&gt; Course / Cohort · Kit triggers Kajabi enrolment on purchase webhook</li>
+<li>Course buyer -&gt; Cohort waitlist · Course graduates routed to cohort apply form on completion of module 12</li>
+<li>Cohort intake -&gt; Skool community · Stripe successful payment auto-invites to private Skool channel</li>
+<li>Course purchase -&gt; Operator Membership trial · 90-day trial auto-applied, billing kicks in at month 4</li>
+<li>All events -&gt; GA4 + Meta Pixel via GTM · captures full funnel attribution</li>
+<li>CRM -&gt; Email · GHL syncs with Kit so 1:1 conversations land in the same record</li>
+</ol>
+<h2>Owner Map</h2>
+<ul>
+<li><strong>Dylan:</strong> filming (cohort sales VSL + monthly office hours + photoshoot day), monthly group Q&amp;A on the live cohort + membership, top-line decisions on copy + brand, supplier / product anecdotes for content</li>
+<li><strong>AG1 (Andrei):</strong> everything else - landing page build, email writing, automation setup, scorecard logic, content production cycles, ads management, weekly reporting</li>
+</ul>
+<h2>Failure Modes + Mitigations</h2>
+<ul>
+<li><strong>Cohort sales VSL filming delays</strong> -&gt; use existing YouTube footage as Phase 1 placeholder; replace with custom cohort VSL by end of Phase 1</li>
+<li><strong>Membership confusion with course buyers</strong> -&gt; 90-day trial framing + clear "your renewal date is X" email cadence prevents perceived double-charge</li>
+<li><strong>Cohort over-fill</strong> -&gt; hard cap at 20 seats per intake. Waitlist auto-routes overflow to next cohort.</li>
+<li><strong>Scorecard over-segmentation</strong> -&gt; start with 3 tiers (foundation / course / cohort); expand to 5 only after 1,000 quiz completions confirms volume by tier</li>
+<li><strong>UK timezone for live calls</strong> -&gt; default cohort group call to a UK-friendly slot (Tue 7pm UK / Wed 7pm UK alternating). Office hours on Calendly with both UK morning + evening windows.</li>
+</ul>
+<h2>KPIs (90-day)</h2>
+<ul>
+<li>Phase 1 · Inner Circle cohort landing live · 8-15 paid cohort seats by end of first intake</li>
+<li>Phase 2 · 500-800 scorecard completions · 8-12% IG-to-email conversion</li>
+<li>Phase 3 · 40+ short-form posts shipped · 2 long-form podcasts published, YouTube end-screen template live across back-catalog</li>
+<li>Phase 4 · Meta CPL under £30 · ROAS 3x by week 12 · operator membership trial-to-paid conversion above 35%</li>
+<li>Year-1 floor target · £100-£400K incremental on top of existing course revenue</li>
+</ul>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-01 &middot; Built for @dylanreeduk</div>
+  </footer>
+</article>
+
+</body>
+</html>
